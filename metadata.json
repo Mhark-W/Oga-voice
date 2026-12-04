@@ -1,0 +1,6 @@
+{
+  "name": "Oga Voice",
+  "description": "Voice-first Pidgin trade companion for roadside artisans. Speak in local Pidgin and workshop slang, snap a photo of a fault, and hear step-by-step repair advice in Audio Pidgin.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
